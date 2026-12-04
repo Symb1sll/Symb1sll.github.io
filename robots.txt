@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://symb1sll.github.io/sitemap.xml

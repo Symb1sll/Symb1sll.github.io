@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Symb1sll 的小窝</title>
+    <link>https:&#x2F;&#x2F;symb1sll.github.io&#x2F;</link>
+    <description>记录 CTF 题解、软件系统安全练习与博客搭建笔记。</description>
+    <language>zh-CN</language>
+    <atom:link href="https:&#x2F;&#x2F;symb1sll.github.io&#x2F;rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>如何在博客上发布文章</title>
+      <link>https:&#x2F;&#x2F;symb1sll.github.io&#x2F;2026&#x2F;05&#x2F;03&#x2F;hello-world&#x2F;</link>
+      <guid isPermaLink="true">https:&#x2F;&#x2F;symb1sll.github.io&#x2F;2026&#x2F;05&#x2F;03&#x2F;hello-world&#x2F;</guid>
+      <pubDate>Sun, 03 May 2026 12:00:00 GMT</pubDate>
+      <description>记录一下在 hexo 上发布文章的方法。</description>
+    </item>
+    <item>
+      <title>Mail System</title>
+      <link>https:&#x2F;&#x2F;symb1sll.github.io&#x2F;2026&#x2F;05&#x2F;03&#x2F;mail-system&#x2F;</link>
+      <guid isPermaLink="true">https:&#x2F;&#x2F;symb1sll.github.io&#x2F;2026&#x2F;05&#x2F;03&#x2F;mail-system&#x2F;</guid>
+      <pubDate>Sun, 03 May 2026 11:43:00 GMT</pubDate>
+      <description>2026软件系统安全赛线上赛的 pwn 题目，关于越界问题和 house of apple2 打法。</description>
+    </item>
+    <item>
+      <title>robo admin</title>
+      <link>https:&#x2F;&#x2F;symb1sll.github.io&#x2F;2026&#x2F;04&#x2F;23&#x2F;robo-admin&#x2F;</link>
+      <guid isPermaLink="true">https:&#x2F;&#x2F;symb1sll.github.io&#x2F;2026&#x2F;04&#x2F;23&#x2F;robo-admin&#x2F;</guid>
+      <pubDate>Thu, 23 Apr 2026 13:14:14 GMT</pubDate>
+      <description>2026软件系统安全赛区域赛的 pwn 题目，关于格式化字符串问题和 house of apple2 打法。</description>
+    </item>
+  </channel>
+</rss>
