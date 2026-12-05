@@ -31,16 +31,20 @@
   <script src="/js/blog-theme.js"></script>
   <link rel="stylesheet" href="/css/blog.css">
   <script src="/js/blog-search.js" defer></script>
+  <script src="/js/blog-sidebar.js" defer></script>
+  <script src="/js/recovered-widgets.js" defer></script>
   
 </head>
 <body>
   <a class="skip-link" href="#blog-main-content">跳到正文</a>
   <header class="site-header">
     <div class="shell header-inner">
-      <a class="brand" href="/">
-        <img src="/images/photo.jpg" alt="" width="36" height="36">
-        <span>Symb1sll 的小窝</span>
-      </a>
+      <div class="brand">
+        <button class="avatar-trigger" type="button" data-sidebar-open hidden aria-label="打开侧栏" aria-haspopup="dialog" aria-controls="blog-sidebar" aria-expanded="false" title="打开侧栏">
+          <img src="/images/photo.jpg" alt="" width="36" height="36">
+        </button>
+        <a class="brand-link" href="/">Symb1sll 的小窝</a>
+      </div>
       <nav class="site-nav" aria-label="主导航">
         <a href="/">首页</a>
         <a href="/archives/">归档</a>
@@ -98,6 +102,96 @@
       </nav>
     </div>
   </footer>
+  <button class="back-to-top" type="button" data-back-to-top hidden aria-label="返回顶部" title="返回顶部">
+    <span aria-hidden="true">↑</span><span data-scroll-percent aria-hidden="true"></span>
+  </button>
+  
+
+<dialog class="site-sidebar" id="blog-sidebar" aria-labelledby="sidebar-title" data-sidebar>
+  <div class="sidebar-content">
+    <header class="sidebar-header">
+      <img class="sidebar-avatar" src="/images/photo.jpg" alt="" width="60" height="60">
+      <div>
+        <h2 id="sidebar-title">Symb1sll 的小窝</h2>
+        <a class="section-link" target="_blank" rel="noopener" href="https://github.com/Symb1sll">GitHub</a>
+      </div>
+      <form method="dialog"><button type="submit" class="close-search" aria-label="关闭侧栏" autofocus>×</button></form>
+    </header>
+
+    <nav class="sidebar-nav" aria-label="侧栏导航">
+      <a href="/archives/">文章归档</a>
+      <a href="/categories/">分类</a>
+      <a href="/rss.xml">RSS</a>
+      <button class="text-button" type="button" data-mascot-toggle data-src="/live2d-widget.html" aria-pressed="false" hidden>看板娘</button>
+    </nav>
+
+    
+      <section class="aside-panel sidebar-music" aria-labelledby="sidebar-music-title" data-playlist>
+        <div class="aside-heading"><h2 id="sidebar-music-title">歌曲</h2></div>
+        <label class="sr-only" for="blog-track-select">选择曲目</label>
+        <select id="blog-track-select" data-track-select>
+          
+            <option value="/media/gymnopedie-no-1.mp3">Gymnopédie No. 1 · Kevin MacLeod</option>
+          
+            <option value="/media/gnossienne-no-1.mp3">Gnossienne No. 1 · La Pianista</option>
+          
+        </select>
+        <audio controls preload="none" src="/media/gymnopedie-no-1.mp3" aria-label="音乐播放器" data-track-audio></audio>
+        <p class="music-status" role="status" data-music-status></p>
+        
+          <p class="music-credit" data-track-credit><a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Gymnopedie_No._1_(ISRC_USUAN1100787).mp3">Kevin MacLeod</a> · <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+        
+          <p class="music-credit" data-track-credit hidden><a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Satie_-_Gnossienne_1.ogg">La Pianista</a> · <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · 维基媒体 MP3 转码</p>
+        
+      </section>
+    
+
+    <section class="aside-panel quote-card" aria-labelledby="sidebar-quote-title" data-quote-card>
+  <div class="aside-heading"><h2 id="sidebar-quote-title">轻松语录</h2></div>
+  <blockquote>
+    <p data-quote-text>代码终于跑通了，我决定把刚才的三小时叫作调研。</p>
+    <footer data-quote-meta>小窝随笔</footer>
+  </blockquote>
+  <div class="quote-actions">
+    <button type="button" class="text-button" data-quote-next hidden>换一句</button>
+    <button type="button" class="text-button" data-quote-auto aria-pressed="false" hidden>自动轮换</button>
+  </div>
+</section>
+
+
+    <section class="aside-panel sidebar-recent" aria-labelledby="sidebar-recent-title">
+      <div class="aside-heading"><h2 id="sidebar-recent-title">近期文章</h2></div>
+      
+        <ul>
+          
+            <li><a href="/2026/05/03/hello-world/" rel="bookmark">如何在博客上发布文章</a><time datetime="2026-05-03T12:00:00.000Z">2026-05-03</time></li>
+          
+            <li><a href="/2026/05/03/mail-system/" rel="bookmark">Mail System</a><time datetime="2026-05-03T11:43:00.000Z">2026-05-03</time></li>
+          
+            <li><a href="/2026/04/23/robo-admin/" rel="bookmark">robo admin</a><time datetime="2026-04-23T13:14:14.000Z">2026-04-23</time></li>
+          
+        </ul>
+      
+    </section>
+
+    
+      <section class="aside-panel sidebar-notice" aria-labelledby="sidebar-notice-title">
+        <div class="aside-heading"><h2 id="sidebar-notice-title">公告</h2></div>
+        <p>欢迎来到 Symb1sll 的小窝，记录学习、做题等等。主要是 CTF 方向啦~~~ QAQ</p>
+      </section>
+    
+
+    <section class="aside-panel" aria-labelledby="sidebar-info-title">
+      <div class="aside-heading"><h2 id="sidebar-info-title">站点信息</h2></div>
+      <dl class="sidebar-stats">
+        <div><dt>文章数</dt><dd>3 篇</dd></div>
+        <div><dt>分类数</dt><dd>2 个</dd></div>
+        <div><dt>最后更新</dt><dd><time datetime="2026-05-03">2026-05-03</time></dd></div>
+      </dl>
+    </section>
+  </div>
+</dialog>
+
   <dialog class="search-dialog" id="blog-search" aria-labelledby="search-title" data-index="/search-index.json">
   <div class="search-panel">
     <div class="search-heading">
