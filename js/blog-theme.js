@@ -41,26 +41,5 @@
       }
       document.dispatchEvent(new Event('blog-theme-change'));
     });
-
-    const mascotToggles = document.querySelectorAll('[data-mascot-toggle]');
-    let frame;
-    for (const toggle of mascotToggles) {
-      toggle.hidden = false;
-      toggle.addEventListener('click', () => {
-        if (frame) {
-          frame.remove();
-          frame = undefined;
-        } else {
-          frame = document.createElement('iframe');
-          frame.className = 'mascot-frame';
-          frame.title = 'Live2D 看板娘';
-          frame.tabIndex = -1;
-          frame.src = toggle.dataset.src;
-          document.body.append(frame);
-        }
-        for (const control of mascotToggles) control.setAttribute('aria-pressed', String(Boolean(frame)));
-        toggle.closest('dialog')?.close();
-      });
-    }
   });
 })();

@@ -32,6 +32,7 @@
   <link rel="stylesheet" href="/css/blog.css">
   <script src="/js/blog-search.js" defer></script>
   <script src="/js/blog-sidebar.js" defer></script>
+  <script src="/js/blog-mascot.js" defer></script>
   <script src="/js/recovered-widgets.js" defer></script>
   
 </head>
@@ -98,13 +99,27 @@
       <nav aria-label="更多链接">
         <a target="_blank" rel="noopener" href="https://github.com/Symb1sll">GitHub</a>
         <a href="/rss.xml">RSS 订阅</a>
-        <button class="text-button" type="button" data-mascot-toggle data-src="/live2d-widget.html" aria-pressed="false" hidden>看板娘</button>
+        <button class="text-button" type="button" data-mascot-toggle aria-controls="blog-mascot" aria-pressed="false" hidden>看板娘</button>
       </nav>
     </div>
   </footer>
   <button class="back-to-top" type="button" data-back-to-top hidden aria-label="返回顶部" title="返回顶部">
     <span aria-hidden="true">↑</span><span data-scroll-percent aria-hidden="true"></span>
   </button>
+  <div class="blog-mascot" id="blog-mascot" role="group" aria-label="看板娘" hidden>
+    <p class="mascot-message" data-mascot-message role="status" aria-atomic="true"></p>
+    <button class="mascot-close" data-mascot-close type="button" aria-label="关闭看板娘" title="关闭看板娘">×</button>
+    <button class="mascot-figure" data-mascot-greet type="button" aria-label="和看板娘打招呼" disabled>
+      <span class="mascot-lift" data-mascot-lift>
+        <span class="mascot-picture" data-mascot-picture></span>
+      </span>
+    </button>
+    <span class="mascot-sparks" data-mascot-sparks aria-hidden="true"></span>
+    <template data-mascot-frames>
+      <img src="/images/celestial-catgirl-idle.webp" alt="" width="576" height="599" decoding="async" data-mascot-idle>
+      <img class="mascot-wink" src="/images/celestial-catgirl-wink.webp" alt="" width="576" height="599" decoding="async" data-mascot-wink>
+    </template>
+  </div>
   
 
 <dialog class="site-sidebar" id="blog-sidebar" aria-labelledby="sidebar-title" data-sidebar>
@@ -122,7 +137,7 @@
       <a href="/archives/">文章归档</a>
       <a href="/categories/">分类</a>
       <a href="/rss.xml">RSS</a>
-      <button class="text-button" type="button" data-mascot-toggle data-src="/live2d-widget.html" aria-pressed="false" hidden>看板娘</button>
+      <button class="text-button" type="button" data-mascot-toggle aria-controls="blog-mascot" aria-pressed="false" hidden>看板娘</button>
     </nav>
 
     

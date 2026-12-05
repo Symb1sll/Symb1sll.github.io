@@ -4,28 +4,14 @@
   <meta charset="utf-8">
   <meta name="robots" content="noindex">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Live2D 看板娘</title>
+  <title>看板娘</title>
   <style>
-    html, body { margin: 0; overflow: hidden; }
-    canvas { max-width: 100vw; max-height: 100vh; }
+    html { color-scheme: light dark; background: transparent; }
+    body { display: grid; margin: 0; min-height: 100vh; place-items: center; background: transparent; }
+    img { display: block; width: min(100vw, 300px); height: auto; max-height: 100vh; object-fit: contain; }
   </style>
 </head>
 <body>
-  <script src="./live2dw/lib/L2Dwidget.min.js"></script>
-  <script>
-    const width = Math.min(150, innerWidth, Math.floor(innerHeight * 150 / 280));
-    const height = Math.floor(width * 280 / 150);
-    L2Dwidget.init({
-      pluginRootPath: 'live2dw/',
-      pluginJsPath: 'lib/',
-      pluginModelPath: 'assets/',
-      tagMode: false,
-      log: false,
-      model: { jsonPath: new URL('./live2dw/assets/shizuku.model.json', location.href).pathname },
-      display: { position: 'right', width, height, hOffset: 0, vOffset: 0 },
-      mobile: { show: true, scale: 1 },
-      react: { opacityDefault: 0.8, opacityOnHover: 0.2 }
-    });
-  </script>
+  <img src="./images/celestial-catgirl-idle.webp" width="576" height="599" alt="异色瞳、长发和星形发饰的猫娘看板娘">
 </body>
 </html>
